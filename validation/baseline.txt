@@ -1,0 +1,1 @@
+2026-09-26: python -u -m unittest discover -s tests -v exited 1; ModuleNotFoundError for absent hyperdynamics module. New-capability baseline, no production implementation existed. Overall deadline 20 seconds.

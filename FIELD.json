@@ -1,0 +1,22 @@
+{
+  "field_id": "hyperdynamics",
+  "contract_version": "0.3.0",
+  "classification": "FRAME",
+  "module": "hyperdynamics",
+  "exports": [
+    "TransitionSystem",
+    "reachable",
+    "lift_path",
+    "couple_paths",
+    "assert_system_isomorphism",
+    "paired_state",
+    "coupled_product"
+  ],
+  "scope": "Admissible transformations and path lifting between reality presentations without a global temporal axis.",
+  "exclusions": [
+    "No native derivation from ground is established.",
+    "No metaphysical existence, physical calibration, or empirical validation is established.",
+    "No claim of Verifier Standard v2 conformance, release, or ClaimGarden deployment."
+  ],
+  "verifier_status": "NOT_CHECKED"
+}

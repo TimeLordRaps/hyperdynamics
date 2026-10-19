@@ -1,0 +1,53 @@
+{
+  "branch": "codex/field-foundation",
+  "claim": "The full current local finite-frame test suite and field export bindings pass.",
+  "classification": "FRAME",
+  "command": [
+    "python",
+    "-u",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v",
+    "--durations",
+    "10"
+  ],
+  "deadline_seconds": 20,
+  "elapsed_seconds": 0.171,
+  "exclusions": [
+    "No per-test process isolation or hung-test stack capture.",
+    "Finite examples do not establish native grounding, universal validity, or empirical truth.",
+    "Local evidence is not a Verifier Standard receipt or conformance result."
+  ],
+  "exit_code": 0,
+  "field_id": "hyperdynamics",
+  "file_sha256": {
+    "FIELD.json": "3f33e662cf8532580da1641f1d4a49598c9b526192f9a3a4b48eaa90bbda529f",
+    "FIELD_SPEC.md": "b2bb4084e79e5a00aff768d0032aad6eb9b2c2aa6ae5713db5a7d1a788fd751b",
+    "PROVENANCE.md": "ded43b5ebc297abc205c16fda4a85f9fc0aea85c3eb056e869d1064513c4f552",
+    "README.md": "4c0e03a22ce31c68c652edeb5735e783161a72a16f1c4827003df64cf3645f99",
+    "hyperdynamics.py": "ce489f5520aee7138eb264ab2db70f9afabf23b0d673be910e7a34088fc7d2f3",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_contract.py": "3404e85d41e7bc7d5d7afd31f109d78175aae1096c45bebf82724b08f4b45322",
+    "tests/test_coupled_paths.py": "a07420f878fb0b16dbea413a8500f44101812898d82f8164b7c0491866a1d00f",
+    "tests/test_system_equivalence.py": "d9277b185e0d72250eb2b462db41cd90fb464d17b441fb4f94a8083508d59a59",
+    "validate.py": "02d2efcadee27dc1f9d618d375009f284f8b48631853bafb2d3a54fc8f09f22e"
+  },
+  "head": "UNBORN",
+  "operating_system": "Windows",
+  "owned_process_terminated": true,
+  "python": "3.12.8",
+  "recorded_at": "2026-09-28T02:11:31.992883+00:00",
+  "result": "PASS",
+  "tests_run": 18,
+  "timed_out": false,
+  "unrun_checks": [
+    {
+      "category": "EXTERNAL_SERVICE_BOUNDARY",
+      "check": "Verifier v2 contract and ClaimGarden publication",
+      "reason": "This runner has no external contract/deployment action; Hyperstratum integration records those separately."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+test_cycles_terminate_without_inventing_global_time (test_contract.DynamicsTests.test_cycles_terminate_without_inventing_global_time) ... ok
+test_duplicate_bridge_and_dangling_edges_rejected (test_contract.DynamicsTests.test_duplicate_bridge_and_dangling_edges_rejected) ... ok
+test_endpoint_agreement_does_not_imply_path_preservation (test_contract.DynamicsTests.test_endpoint_agreement_does_not_imply_path_preservation) ... ok
+test_explicit_cross_kind_step_allowed (test_contract.DynamicsTests.test_explicit_cross_kind_step_allowed) ... ok
+test_incomplete_kind_assignment_rejected (test_contract.DynamicsTests.test_incomplete_kind_assignment_rejected) ... ok
+test_invalid_source_path_rejected (test_contract.DynamicsTests.test_invalid_source_path_rejected) ... ok
+test_lift_preserves_a_declared_step (test_contract.DynamicsTests.test_lift_preserves_a_declared_step) ... ok
+test_missing_bridge_remains_error (test_contract.DynamicsTests.test_missing_bridge_remains_error) ... ok
+test_reachability_has_no_implicit_cross_kind_edge (test_contract.DynamicsTests.test_reachability_has_no_implicit_cross_kind_edge) ... ok
+test_unknown_start_and_empty_path_rejected (test_contract.DynamicsTests.test_unknown_start_and_empty_path_rejected) ... ok
+test_compatible_joint_path (test_coupled_paths.CoupledPathsTests.test_compatible_joint_path) ... ok
+test_endpoint_agreement_hides_intermediate_conflict (test_coupled_paths.CoupledPathsTests.test_endpoint_agreement_hides_intermediate_conflict) ... ok
+test_individual_illegal_path_is_rejected_before_coupling (test_coupled_paths.CoupledPathsTests.test_individual_illegal_path_is_rejected_before_coupling) ... ok
+test_missing_boundary_and_unequal_schedule_are_rejected (test_coupled_paths.CoupledPathsTests.test_missing_boundary_and_unequal_schedule_are_rejected) ... ok
+test_bijective_transport_preserves_every_step_both_directions (test_system_equivalence.SystemEquivalenceTests.test_bijective_transport_preserves_every_step_both_directions) ... ok
+test_coarse_boundary_can_hide_structural_difference (test_system_equivalence.SystemEquivalenceTests.test_coarse_boundary_can_hide_structural_difference) ... ok
+test_one_supplied_path_does_not_establish_system_equivalence (test_system_equivalence.SystemEquivalenceTests.test_one_supplied_path_does_not_establish_system_equivalence) ... ok
+test_product_rejects_incompatible_intermediate_boundary (test_system_equivalence.SystemEquivalenceTests.test_product_rejects_incompatible_intermediate_boundary) ... ok
+
+Slowest test durations
+----------------------------------------------------------------------
+0.000s     test_coarse_boundary_can_hide_structural_difference (test_system_equivalence.SystemEquivalenceTests.test_coarse_boundary_can_hide_structural_difference)
+0.000s     test_bijective_transport_preserves_every_step_both_directions (test_system_equivalence.SystemEquivalenceTests.test_bijective_transport_preserves_every_step_both_directions)
+0.000s     test_endpoint_agreement_hides_intermediate_conflict (test_coupled_paths.CoupledPathsTests.test_endpoint_agreement_hides_intermediate_conflict)
+0.000s     test_missing_boundary_and_unequal_schedule_are_rejected (test_coupled_paths.CoupledPathsTests.test_missing_boundary_and_unequal_schedule_are_rejected)
+0.000s     test_product_rejects_incompatible_intermediate_boundary (test_system_equivalence.SystemEquivalenceTests.test_product_rejects_incompatible_intermediate_boundary)
+0.000s     test_duplicate_bridge_and_dangling_edges_rejected (test_contract.DynamicsTests.test_duplicate_bridge_and_dangling_edges_rejected)
+0.000s     test_individual_illegal_path_is_rejected_before_coupling (test_coupled_paths.CoupledPathsTests.test_individual_illegal_path_is_rejected_before_coupling)
+0.000s     test_one_supplied_path_does_not_establish_system_equivalence (test_system_equivalence.SystemEquivalenceTests.test_one_supplied_path_does_not_establish_system_equivalence)
+0.000s     test_cycles_terminate_without_inventing_global_time (test_contract.DynamicsTests.test_cycles_terminate_without_inventing_global_time)
+0.000s     test_endpoint_agreement_does_not_imply_path_preservation (test_contract.DynamicsTests.test_endpoint_agreement_does_not_imply_path_preservation)
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.001s
+
+OK
