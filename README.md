@@ -41,3 +41,5 @@ The five distinct field roles are Hypergeometry (placement), Hypertopology (near
 Verifier Standard (VSTD: bounded computational-claim evidence, with no physical unit) compatibility targets the local Verifier 2.0.0 release candidate through Hyperstratum's actual inspected adapter. Local test evidence does not establish VSTD conformance. `verifier_status` remains `NOT_CHECKED` until an actual contract check runs against pinned implementation and inputs. ClaimGarden publication and hosting are separate future gates.
 
 [AGENT_HANDOFF.md](AGENT_HANDOFF.md) records continuity; [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md) records remaining obligations. No license grant, remote repository, commit, package release, or publication is implied by local creation.
+
+[![Sponsor TimeLordRaps](https://img.shields.io/badge/Sponsor-TimeLordRaps-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/TimeLordRaps)
